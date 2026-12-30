@@ -1,0 +1,1 @@
+import{Gn as e}from"./useValueChanged-DTQjDOBp.js";function t(t){return t instanceof e&&(t.status===401||t.status===403&&t.code!==`csrf_invalid`||[`forbidden`,`password_change_required`,`unauthenticated`].includes(t.code))}export{t};

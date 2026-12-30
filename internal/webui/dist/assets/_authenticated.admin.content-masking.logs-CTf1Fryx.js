@@ -1,0 +1,1 @@
+import{t as e}from"./masking-events-page-D0YEkpkl.js";import{r as t}from"./index-DwqTUtJf.js";import{t as n}from"./jsx-runtime-C3cWAN_r.js";var r=n();function i(){let n=t.useSearch(),i=t.useNavigate();return(0,r.jsx)(e,{mode:`logs`,search:n,onApply:(e,t)=>void i({search:e,replace:t})})}export{i as component};

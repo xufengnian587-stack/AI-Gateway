@@ -1,0 +1,1 @@
+import{mt as e}from"./index-DwqTUtJf.js";import{t}from"./jsx-runtime-C3cWAN_r.js";var n=t(),r=()=>(0,n.jsx)(e,{kind:`forbidden`});export{r as component};

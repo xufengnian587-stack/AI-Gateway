@@ -1,0 +1,1 @@
+import{m as e,p as t}from"./input-VXHUpPhZ.js";import{t as n}from"./j1-list-BFUMJIFk.js";import{t as r}from"./jsx-runtime-C3cWAN_r.js";var i=r();function a(){let r=t();return r&&e(r)&&!r.mustChangePassword?(0,i.jsx)(n,{viewer:r.id,mode:`policies`},r.id):null}var o=a;export{o as component};

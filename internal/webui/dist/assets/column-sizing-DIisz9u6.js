@@ -1,0 +1,1 @@
+import{d as e,g as t}from"./useValueChanged-DTQjDOBp.js";function n(n,r){if(!t(n))return{};let i={};for(let[t,{min:a,max:o}]of Object.entries(r)){let r=n[t];a<o&&e(r,a,o)&&(i[t]=r)}return i}export{n as t};

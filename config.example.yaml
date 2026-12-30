@@ -1,0 +1,22 @@
+server:
+  listen_address: "0.0.0.0"
+  http_port: 8081
+  shutdown_timeout: 15s
+
+logging:
+  level: info
+  format: text
+
+database:
+  driver: sqlite
+  sqlite_path: "/opt/ai-gateway/data/db/ai-gateway.db"
+  max_open_connections: 20
+  max_idle_connections: 5
+
+security:
+  credential_key_path: "/opt/ai-gateway/data/security/credential.key"
+  secure_cookies: false
+  initial_admin_username: admin
+
+upstream:
+  http2: true

@@ -1,0 +1,2 @@
+function e(e,t){let n=(e?e.replace(/\/+$/,``):`/v1`)+t;return t===`/realtime`?n.replace(/^https:/i,`wss:`).replace(/^http:/i,`ws:`)+`?model=<model>`:n}function t(t,n,r){let i=e=>`'`+e.replaceAll(`'`,`'\\''`)+`'`;return[`curl ${i(e(t,`/images/edits`))} \\`,`  -H 'Authorization: Bearer YOUR_API_KEY' \\`,`  --form-string ${i(`model=`+n)} \\`,`  --form-string ${i(`prompt=`+r)} \\`,`  -F 'image=@image.png'`].join(`
+`)}export{t as n,e as t};

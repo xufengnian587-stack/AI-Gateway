@@ -1,0 +1,1 @@
+import{t as e}from"./playground-page-M_zH1Dgh.js";import{t}from"./jsx-runtime-C3cWAN_r.js";var n=t(),r=()=>(0,n.jsx)(e,{admin:!0});export{r as component};

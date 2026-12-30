@@ -1,0 +1,1 @@
+import{r as e}from"./rolldown-runtime-XKyaHtl9.js";import{n as t}from"./jsx-runtime-C3cWAN_r.js";var n=e(t(),1);function r(e,t,r,i){(0,n.useEffect)(()=>{!i||e.page<=r||t(t=>t===e?{...t,page:r}:t)},[i,r,e,t])}export{r as t};

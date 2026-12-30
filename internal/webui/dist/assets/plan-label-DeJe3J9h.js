@@ -1,0 +1,1 @@
+import{a as e,i as t}from"./format-DPqGKYun.js";var n={"6h":`tokenPlans.sixHours`,"7d":`tokenPlans.week`,"30d":`tokenPlans.month`};function r(r,i,a,o=!1){return`${r.name} · ${i(n[r.period])} · ${o?e(r.limit,a):t(r.limit)}`}export{n,r as t};

@@ -1,0 +1,1 @@
+import{wr as e}from"./useValueChanged-DTQjDOBp.js";function t(t){let n=e(t);return{meta:{refreshScope:n},placeholderData:(e,t)=>t?.meta?.refreshScope===n?e:void 0}}export{t};

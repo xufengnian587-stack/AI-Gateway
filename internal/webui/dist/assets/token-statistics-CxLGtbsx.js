@@ -1,0 +1,1 @@
+function e({cachedTokens:e,totalTokens:t},n){if(t===null)return n;let r=BigInt(t);if(r===0n)return`0.0%`;let i=BigInt(e),a=((i>r?r:i)*1000n+r/2n)/r;return`${a/10n}.${a%10n}%`}export{e as t};
